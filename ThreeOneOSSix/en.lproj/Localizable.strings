@@ -559,10 +559,10 @@
 "repository.disabled" = "Disabled";
 "repository.refreshing" = "Refreshing…";
 "repository.package_count" = "%lld packages";
-"repository.search_prompt" = "Search packages, authors, or bundles";
+"repository.search_prompt" = "";
 "repository.search_results" = "%lld Results";
-"repository.search_title" = "Find a Package";
-"repository.search_message" = "Search all enabled sources by package name, author, category, or target bundle.";
+"repository.search_title" = "";
+"repository.search_message" = "";
 "repository.search_empty" = "No Matching Packages";
 "repository.search_empty_message" = "Try another name, author, category, or bundle identifier.";
 "repository.description" = "Description";

@@ -541,10 +541,10 @@
 "repository.disabled" = "비활성화됨";
 "repository.refreshing" = "새로 고치는 중…";
 "repository.package_count" = "패키지 %lld개";
-"repository.search_prompt" = "패키지, 작성자 또는 번들 검색";
+"repository.search_prompt" = "";
 "repository.search_results" = "결과 %lld개";
-"repository.search_title" = "패키지 찾기";
-"repository.search_message" = "패키지 이름, 작성자, 카테고리 또는 대상 번들로 모든 활성화된 소스를 검색합니다.";
+"repository.search_title" = "";
+"repository.search_message" = "";
 "repository.search_empty" = "일치하는 패키지 없음";
 "repository.search_empty_message" = "다른 이름, 작성자, 카테고리 또는 번들 식별자를 시도하세요.";
 "repository.description" = "설명";

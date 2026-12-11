@@ -559,10 +559,10 @@
 "repository.disabled" = "已停用";
 "repository.refreshing" = "正在刷新…";
 "repository.package_count" = "%lld 个软件包";
-"repository.search_prompt" = "搜索软件包、作者或 Bundle";
+"repository.search_prompt" = "";
 "repository.search_results" = "%lld 个结果";
-"repository.search_title" = "查找软件包";
-"repository.search_message" = "按软件包名称、作者、分类或目标 Bundle 搜索所有已启用的软件源。";
+"repository.search_title" = "";
+"repository.search_message" = "";
 "repository.search_empty" = "没有匹配的软件包";
 "repository.search_empty_message" = "请尝试其他名称、作者、分类或 Bundle Identifier。";
 "repository.description" = "说明";

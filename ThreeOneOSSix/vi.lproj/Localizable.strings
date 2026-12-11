@@ -559,10 +559,10 @@
 "repository.disabled" = "Đã tắt";
 "repository.refreshing" = "Đang làm mới…";
 "repository.package_count" = "%lld gói";
-"repository.search_prompt" = "Tìm gói, tác giả hoặc bundle";
+"repository.search_prompt" = "";
 "repository.search_results" = "%lld kết quả";
-"repository.search_title" = "Tìm gói";
-"repository.search_message" = "Tìm trong mọi nguồn đã bật theo tên gói, tác giả, danh mục hoặc bundle đích.";
+"repository.search_title" = "";
+"repository.search_message" = "";
 "repository.search_empty" = "Không tìm thấy gói";
 "repository.search_empty_message" = "Thử tên, tác giả, danh mục hoặc bundle identifier khác.";
 "repository.description" = "Mô tả";
