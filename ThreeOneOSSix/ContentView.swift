@@ -61,6 +61,9 @@ struct ContentView: View {
         .onChange(of: patchDraftCoordinator.importRequest?.id) { requestID in
             if requestID != nil { tabNavigation.select(AppSection.installed.rawValue) }
         }
+        .onChange(of: tabNavigation.selectedTab) { _ in
+            tabNavigation.reconcileSelection(with: featureVisibility)
+        }
         .onAppear {
             tabNavigation.reconcileSelection(with: featureVisibility)
 #if !targetEnvironment(simulator)
@@ -244,7 +247,7 @@ struct ContentView: View {
         let selected = AppSection(rawValue: tabNavigation.selectedTab)
         return selected.flatMap {
             featureVisibility.isVisible($0) ? $0 : nil
-        } ?? .home
+        } ?? .search
     }
 
     private func openSettings() {

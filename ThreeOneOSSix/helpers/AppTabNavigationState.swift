@@ -110,7 +110,7 @@ struct FeatureVisibility: Equatable {
         // Fixed product shape: 功能 / 文件 / 搜索 / 清理 / 备份. Wallpapers,
         // repository and patch entry points live inside the feature hub
         // instead of the tab bar.
-        [.home, .files, .search, .cleaner, .backup]
+        [.search]
     }
 
     func isVisible(_ section: AppSection) -> Bool {
@@ -123,7 +123,7 @@ struct AppTabNavigationState: Equatable {
     private(set) var filesTabs: FilesTabSession
 
     init(
-        selectedTab: Int = 0,
+        selectedTab: Int = AppSection.search.rawValue,
         filesNavigationPath: [FileBrowserDestination] = []
     ) {
         self.selectedTab = selectedTab
@@ -151,7 +151,7 @@ struct AppTabNavigationState: Equatable {
     mutating func reconcileSelection(with visibility: FeatureVisibility) {
         guard let selectedSection = AppSection(rawValue: selectedTab),
               visibility.isVisible(selectedSection) else {
-            selectedTab = AppSection.home.rawValue
+            selectedTab = AppSection.search.rawValue
             return
         }
     }
