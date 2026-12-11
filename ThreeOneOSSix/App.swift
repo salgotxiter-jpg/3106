@@ -273,10 +273,7 @@ class AppState: ObservableObject {
     /// automatically after a failure would recreate the silent loop this change
     /// removed. The user re-opens Unlock explicitly to try again.
     var needsUnlock: Bool {
-        ExploitSupportPolicy.requiresExplicitUnlock(
-            isKernelBackend: SandboxAccess.backend == .kernel,
-            hasAccess: exploitStatus.isSuccess
-        )
+        false
     }
 
     private func refreshKernelExploitStatus() {
