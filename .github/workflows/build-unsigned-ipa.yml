@@ -71,3 +71,11 @@ jobs:
         with:
           name: 3106-unsigned-ipa
           path: "3106-*-unsigned.ipa"
+
+      - name: Publish IPA as release asset
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create "v${IPA_VERSION}-fork-${GITHUB_RUN_ID}" "$IPA" \
+            --title "3106 ${IPA_VERSION} unsigned IPA" \
+            --notes "Built by GitHub Actions from ${GITHUB_SHA} on macos-15-intel. Unsigned; sign before installing."
