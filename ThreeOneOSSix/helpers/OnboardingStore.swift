@@ -24,11 +24,7 @@ enum OnboardingStore {
     static func shouldShow(hasCompleted: Bool) -> Bool { !hasCompleted }
 
     static func shouldShow() -> Bool {
-#if targetEnvironment(simulator)
-        if ProcessInfo.processInfo.arguments.contains("--skip-onboarding") { return false }
-        if ProcessInfo.processInfo.arguments.contains("--reset-onboarding") { return true }
-#endif
-        return shouldShow(defaults: .standard)
+        false
     }
 
     /// Testable overload: the migration path must be exercised against a
